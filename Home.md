@@ -1,1 +1,4 @@
-- [zpao/qrcode.react](https://github.com/zpao/qrcode.react) - A <QRCode/> component for use with React.
+- [zpao/qrcode.react](https://github.com/zpao/qrcode.react)
+- [theomessin/vue-qriously](https://github.com/theomessin/vue-qriously)
+- [superman66/vue-qart](https://github.com/superman66/vue-qart)
+- [gruhn/vue-qrcode-reader](https://github.com/gruhn/vue-qrcode-reader)
