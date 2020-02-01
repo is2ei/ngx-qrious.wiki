@@ -1,0 +1,1 @@
+- [zpao/qrcode.react](https://github.com/zpao/qrcode.react) - A <QRCode/> component for use with React.
